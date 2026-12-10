@@ -13,3 +13,7 @@ mkdir -p ~/.claude/skills/mechanical-3d-craft && curl -fsSL https://raw.githubus
 ```
 
 **As a plain prompt:** paste the contents of [`SKILL.md`](SKILL.md) into a system prompt or the start of a chat.
+
+## License
+
+[MIT](LICENSE)
